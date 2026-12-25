@@ -1,4 +1,4 @@
-Сангрита • Учебный сайт-каталог
+Сангрита
 Сайт https://krojil.github.io/PROEKT-IP/
 Исходники https://github.com/KROJIL/PROEKT-IP
 
