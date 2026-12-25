@@ -1,68 +1,672 @@
 <!doctype html>
-<html lang="ru"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Сангрита — мексиканское кафе в Йошкар-Оле | Меню и доставка</title>
-<meta name="description" content="Тако, буррито и кесадильи в такерии «Сангрита» на бульваре Чавайна, 36. Смотрите меню с ценами, рассчитывайте доставку по Йошкар-Оле и Медведево.">
-<link rel="canonical" href="https://krojil.github.io/PROEKT-IP/"><link rel="icon" href="pepper.svg">
-<meta property="og:title" content="Сангрита • Мексиканская такерия"><meta property="og:image" content="https://krojil.github.io/PROEKT-IP/img/interior-1.webp">
-<link rel="preload" href="fonts/Oswald_700Bold.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Сангрита","servesCuisine":"Мексиканская","telephone":"+78362484316","address":{"@type":"PostalAddress","addressLocality":"Йошкар-Ола","streetAddress":"бульвар Чавайна, 36","addressCountry":"RU"},"menu":"https://krojil.github.io/PROEKT-IP/#menu","image":"https://krojil.github.io/PROEKT-IP/img/interior-1.webp","openingHours":["Su-Th 12:00-24:00","Fr-Sa 12:00-02:00"]}</script>
-<script defer src="menu.js"></script><script defer src="logic.js"></script><script defer src="app.js"></script></head>
+<html lang="ru" data-type="place" data-radius="rounded" data-buttons="solid" data-motion="quiet">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <meta name="description" content="Сангрита — мексиканская такерия в Йошкар-Оле. Тако, буррито, кесадильи, акции и доставка на бульваре Чавайна, 36.">
+  <meta name="theme-color" content="#fff2d4">
+  <title>Сангрита — мексиканская такерия в Йошкар-Оле</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shop.css">
+  <script src="app.js" defer></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Сангрита",
+  "url": "https://krojil.github.io/PROEKT-IP/",
+  "hasMenu": "https://krojil.github.io/PROEKT-IP/#menu",
+  "image": "https://krojil.github.io/PROEKT-IP/images/interior-1.jpg",
+  "telephone": "+79677584316",
+  "servesCuisine": "Мексиканская",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "бульвар Чавайна, 36",
+    "addressLocality": "Йошкар-Ола",
+    "addressCountry": "RU"
+  },
+  "openingHours": [
+    "Su-Th 12:00-00:00",
+    "Fr-Sa 12:00-02:00"
+  ]
+}</script>
+</head>
 <body id="top">
-<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
-<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
-<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7Z M8 10V6a4 4 0 0 1 8 0v4"/></symbol>
-<symbol id="phone" viewBox="0 0 24 24"><path d="m3 4 4-2 4 6-3 3q2 4 6 5l2-3 6 4-2 4C12 24 0 11 3 4Z"/></symbol>
-<symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
-</defs></svg>
-<header><div class="wrap bar">
-<a class="logo" href="#top"><img src="pepper.svg" alt="" width="47" height="47">Сангрита</a>
-<nav id="links"><a href="#menu">Меню</a><a href="#offers">Акции</a><a href="#delivery">Доставка</a><a href="#about">О кафе</a><a href="#contacts">Контакты</a></nav>
-<a class="tel" href="tel:+78362484316" aria-label="Позвонить в кафе"><svg><use href="#phone"/></svg><span>48-43-16</span></a>
-<button class="btn basket" id="openCart" aria-label="Корзина"><svg><use href="#bag"/></svg><span>Корзина</span><b id="count">0</b></button>
-<button id="burger" aria-label="Навигация" aria-controls="links" aria-expanded="false"><i></i><i></i><i></i></button>
-</div></header>
-<main>
-<section class="hero"><div class="wrap heroGrid">
-<div class="intro">
-<a class="address" href="#contacts"><svg><use href="#pin"/></svg>Йошкар-Ола, бульвар Чавайна, 36</a>
-<h1>Мексика<br>на вкус<span>!</span></h1>
-<p>Тако, буррито и кесадильи в центре Йошкар-Олы. Тортильи и соусы готовим сами.</p>
-<div class="actions"><a class="btn red" href="#menu">Смотреть меню</a><a class="btn outline" href="#contacts">Как добраться</a></div>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="wordmark" href="#main" aria-label="Сангрита, главная"><img src="images/logo.png" width="125" height="125" alt="Сангрита"></a>
+      <nav aria-label="Основная навигация">
+        <a href="#menu">Меню</a><a href="#offers">Акции</a><a href="#delivery">Доставка</a><a href="#visit">Как найти</a>
+      </nav>
+      <a class="button button-dark nav-call" href="tel:+79677584316">Позвонить</a><button class="button button-dark" id="basket" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h3l3 13h12l2-9H6"/><circle cx="9" cy="20" r="1"/><circle cx="19" cy="20" r="1"/></svg> <span class="basketName">Корзина</span> <span id="qty">0</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title" data-enter>
+      <figure class="hero-image">
+        <img src="images/interior-1.jpg" alt="" fetchpriority="high" width="1080" height="720">
+      </figure>
+      <div class="wrap hero-copy">
+        <div class="hero-brand"><p class="eyebrow">Мексиканская такерия · Йошкар-Ола</p><h1 id="hero-title">Сангрита</h1><div class="actions"><a class="button button-dark" href="#menu">Смотреть меню</a><a class="hero-visit" href="#visit">Бульвар Чавайна, 36</a></div></div>
+<div class="hero-aside"><div class="hero-text"><strong lang="es">¡Hola, amigos!</strong>
+<p>«Сангрита» — уютная такерия на бульваре Чавайна. Название с испанского переводится как «кровушка». Так в Мексике называют пряный напиток.</p>
+<p>Главное блюдо у нас — тако. Для него мы сами готовим тортильи и соусы. Попробуй «Аль Пастор» со свининой и ананасом с гриля или выбери буррито, кесадилью и начос. На десерт — чуррос.</p>
+<b>Ждём тебя! <span lang="es">¡Viva México!</span></b></div></div>
 </div>
-<div class="art"><svg class="rays" viewBox="0 0 640 620" aria-hidden="true"><g fill="none" stroke="#167054" stroke-width="7" stroke-linecap="round">
-<path d="M61 113 29 80M48 143 5 128M89 95 73 51M561 480l46 17m-61 7 35 35m-60-13 18 41"/>
-</g><g fill="#dc3520"><path d="M57 429q1 32 26 34-25 2-26 33-4-32-28-33 23-4 28-34Z"/></g></svg>
-<img class="plate" src="img/tacos.webp" alt="Тако с мясом, кинзой, лаймом и красной сальсой на бирюзовой тарелке" width="1080" height="1080" fetchpriority="high">
-<a class="seal" href="#offers" aria-label="Тако-вторник, узнать об акции"><svg viewBox="0 0 160 160" aria-hidden="true"><path fill="#ffc335" stroke="#231f18" stroke-width="2.5" d="M80.0 2.0L91.5 15.0L106.7 6.7L113.0 22.8L130.1 20.2L130.6 37.6L147.5 41.0L142.0 57.4L156.8 66.5L146.0 80.0L156.8 93.5L142.0 102.6L147.5 119.0L130.6 122.4L130.1 139.8L113.0 137.2L106.7 153.3L91.5 145.0L80.0 158.0L68.5 145.0L53.3 153.3L47.0 137.2L29.9 139.8L29.4 122.4L12.5 119.0L18.0 102.6L3.2 93.5L14.0 80.0L3.2 66.5L18.0 57.4L12.5 41.0L29.4 37.6L29.9 20.2L47.0 22.8L53.3 6.7L68.5 15.0Z"/></svg><span>ТАКО<br>ВТОРНИК<br><b>160 ₽</b></span></a>
-<span class="hola">¡Hola, amigo!</span>
-</div></div></section>
-<div class="ribbon" aria-hidden="true"><div><span>Тако ✷ Буррито ✷ Кесадилья ✷ Начос ✷ Чуррос ✷ Гуакамоле ✷ </span><span>Тако ✷ Буррито ✷ Кесадилья ✷ Начос ✷ Чуррос ✷ Гуакамоле ✷ </span><span>Тако ✷ Буррито ✷ Кесадилья ✷ Начос ✷ Чуррос ✷ Гуакамоле ✷ </span><span>Тако ✷ Буррито ✷ Кесадилья ✷ Начос ✷ Чуррос ✷ Гуакамоле ✷ </span></div></div>
-<section class="wrap section" id="menu"><div class="row"><h2>Наше меню</h2><label class="search"><svg><use href="#lens"/></svg><input id="query" type="search" maxlength="80" aria-label="Поиск по меню" placeholder="Блюдо или ингредиент"></label></div>
-<div class="filters" aria-label="Категории блюд"></div>
-<div class="cards"></div><p class="empty" role="status" hidden>Ничего не нашли. <button id="reset">Сбросить поиск и фильтр</button></p>
-<button id="more" class="btn outline">Показать ещё</button>
-<small>Цены ориентировочные. Состав, наличие и стоимость уточняйте в кафе.</small>
-<noscript><a href="https://sangrita12.ru/m/">Посмотреть меню кафе</a></noscript></section>
-<section id="offers" class="wrap section appear"><h2>Акции и обеды</h2><div class="specials">
-<article><h3>Тако-вторник</h3><p>По вторникам тако за 160 ₽. Какие начинки участвуют в акции, подскажет бармен.</p><a class="btn outline" id="seeTacos" href="#menu">Выбрать тако</a></article>
-<article><h3>Комбо-обеды</h3><p>С 12:00 до 17:00. Напиток входит в каждый обед.</p>
-<p class="line">Салат и суп <b>320 ₽</b></p><p class="line">Салат или суп с горячим <b>420 ₽</b></p><p class="line">Салат, суп и горячее <b>520 ₽</b></p></article></div></section>
-<section id="delivery" class="green"><div class="wrap section split appear"><div><h2>Доставка</h2><p>Ежедневно с 12:00 до 23:00.<br>Обычно курьер приезжает за 60–90 минут.</p>
-<p>По Йошкар-Оле и Медведево от 1 500 ₽ доставим бесплатно. До этой суммы доставка стоит 250 ₽ и 270 ₽ соответственно.</p>
-<details><summary>Доставка в другие районы</summary><p>В Знаменский, Семёновку, Нольку, Данилово, Новотроицк, Сидорово, Новый, Савино, Руэм и Дорожный доставку оплачивает покупатель по тарифу Яндекс Доставки.</p></details></div>
-<form id="calc" novalidate><h3>Сколько выйдет с доставкой?</h3><label>Куда привезти?<select id="town"><option>Йошкар-Ола</option><option>Медведево</option></select></label>
-<label>Сумма блюд, ₽<input id="amount" inputmode="numeric" maxlength="7" value="1000" required></label><button class="btn red">Рассчитать</button><output id="quote" aria-live="polite"></output></form></div></section>
-<section id="about" class="wrap section split appear"><div class="gallery"><img id="hall" src="img/interior-1.webp" alt="Зал Сангриты с яркими стульями и вывеской" loading="lazy" width="1080" height="720"><div id="slides" aria-label="Фотографии кафе"><button aria-label="Зал" aria-pressed="true"></button><button aria-label="Интерьер" aria-pressed="false"></button><button aria-label="Барная стойка" aria-pressed="false"></button></div></div>
-<div><h2>Как у нас</h2><p>«Сангрита» — такерия на бульваре Чавайна. В зале яркие стулья, цветные гирлянды и длинная барная стойка.</p><p>Для первого знакомства попробуй «Аль Пастор» с ананасом. Если хочется мягкого вкуса, возьми тако с бататом и адыгейским сыром.</p><a class="btn outline" href="tel:+78362484316">Позвонить в кафе</a></div></section>
-<section id="contacts"><div class="wrap section appear"><h2>Как нас найти</h2><div class="contactGrid"><div><h3>Йошкар-Ола</h3><p>Бульвар Чавайна, 36</p><a class="btn red" href="https://yandex.ru/maps/?rtext=~56.63528855,47.89713871&amp;rtt=pd" target="_blank" rel="noopener">Построить маршрут</a></div>
-<div><h3>Часы работы</h3><p>Вс–чт с 12:00 до 00:00<br>Пт–сб с 12:00 до 02:00</p><strong id="status"></strong></div>
-<div><h3>Связаться</h3><p><a href="tel:+78362484316">+7 (8362) 48-43-16</a></p><a href="https://t.me/sangritataqueria">Канал в Telegram</a></div></div></div></section>
-</main>
-<footer><div class="wrap"><a class="logo" href="#top">Сангрита</a><span>Учебный проект • Заказы принимают в кафе</span><a href="https://sangrita12.ru/">Официальный сайт</a></div></footer>
-<dialog id="detail" aria-labelledby="itemName"><button class="close" aria-label="Закрыть">×</button><div id="info"></div></dialog>
-<dialog id="cart" aria-labelledby="bagName"><button class="close" aria-label="Закрыть">×</button><h2 id="bagName">Корзина</h2><div id="items"></div>
-<div id="payment"><label>Способ получения<select id="area"><option>Йошкар-Ола</option><option>Медведево</option><option>Заберу в кафе</option></select></label><div id="total" aria-live="polite"></div>
-<p>Скопируйте список или продиктуйте его по телефону. Корзина не отправляет заказ автоматически.</p><div class="actions"><button id="copy" class="btn outline">Скопировать</button><a class="btn red" href="tel:+78362484316">Позвонить</a></div><output id="notice"></output></div><button id="resume">Вернуться к меню</button></dialog>
+</section>
+
+    
+
+    
+    <section id="menu" class="wrap section menu" aria-labelledby="menu-title">
+      <div class="toolbar">
+            <div><h2 id="menu-title" data-reveal>Меню</h2><small>Есть и неострые блюда</small></div>
+            <label class="search"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">Поиск по всему меню</span><input id="search" type="search" placeholder="Поиск по меню" autocomplete="off"></label>
+            <label>Сортировка
+                <select id="sort">
+                    <option value="default">По умолчанию</option>
+                    <option value="up">Сначала дешевле</option>
+                    <option value="down">Сначала дороже</option>
+                    <option value="name">По названию А–Я</option>
+                </select>
+            </label>
+        </div>
+        <div class="groups filters" id="categories" role="group" aria-label="Категории блюд"><button aria-pressed="true">Все</button><button aria-pressed="false">Тако</button><button aria-pressed="false">Буррито</button><button aria-pressed="false">Кесадильи</button><button aria-pressed="false">Закуски</button><button aria-pressed="false">Супы</button><button aria-pressed="false">Салаты</button><button aria-pressed="false">Горячие блюда</button><button aria-pressed="false">Десерты</button><button aria-pressed="false">Напитки</button><button aria-pressed="false">Соусы</button><button aria-pressed="false">Новинки меню</button><button aria-pressed="false">Сезонное меню</button></div><span class="categoryScroll" hidden><button type="button" id="catsPrev" aria-label="Прокрутить категории влево">←</button><button type="button" id="catsNext" aria-label="Прокрутить категории вправо">→</button></span><button id="expandCats" aria-controls="categories" aria-expanded="false">Все категории ↓</button>
+        <div id="empty" hidden><h3>Ничего не нашли</h3><p>Попробуй другое название или выбери другую категорию.</p><button id="reset">Сбросить фильтры</button></div>
+        <div id="dishes" class="dishes">
+            <article class="dish" data-group="Тако" data-price="350" data-code="2957ac" data-available="1">
+                <img src="shop/images/menu/2957ac.webp" loading="lazy" alt="Тако Аль Пастор" width="620" height="1111">
+                <h3>Тако Аль Пастор</h3>
+                <small>160 г</small><p data-full="Свинина, маринованная в цитрусах и обжаренная на открытом огне, ананас гриль, соус “Чипотле”, лук маринованный в гибискусе, арахис, кинза">Свинина в цитрусовом маринаде, ананас с гриля и чипотле</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без лука">Без лука<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без арахиса">Без арахиса<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>350 ₽</b><button aria-label="Выбрать — Тако Аль Пастор">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Буррито" data-price="460" data-code="48fae5" data-available="1">
+                <img src="shop/images/menu/48fae5.webp" loading="lazy" alt="Буррито с цыплёнком" width="620" height="930">
+                <h3>Буррито с цыплёнком</h3>
+                <small>320 г</small><p data-full="Нежное филе цыпленка в панировке, фасоль, кукуруза, сыры полумягких сортов, сладкий перец, соус «Айоли», соус «Крема», кинза">Цыплёнок в панировке, фасоль, кукуруза и сладкий перец</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без сладкого перца">Без сладкого перца<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без фасоли">Без фасоли<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кукурузы">Без кукурузы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="70" data-name="Бекон · 20 г">Бекон · 20 г<span>+70 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Сыр полумягкий · 20 г">Сыр полумягкий · 20 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>460 ₽</b><button aria-label="Выбрать — Буррито с цыплёнком">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Кесадильи" data-price="420" data-code="955809" data-available="1">
+                <img src="shop/images/menu/955809.webp" loading="lazy" alt="Кесадилья «Четыре сыра»" width="620" height="930">
+                <h3>Кесадилья «Четыре сыра»</h3>
+                <small>230 г</small><p data-full="Сочетание нескольких видов сыров (полумягкий, моцарелла, адыгейский, дор блю), томатная сальса и глазурь">Моцарелла, адыгейский сыр, дорблю и полумягкий сыр</p><template><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="110" data-name="Авокадо · 30 г">Авокадо · 30 г<span>+110 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Батат · 30 г">Батат · 30 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="70" data-name="Бекон · 20 г">Бекон · 20 г<span>+70 ₽</span></label>
+<label><input type="checkbox" value="70" data-name="Дорблю · 20 г">Дорблю · 20 г<span>+70 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>420 ₽</b><button aria-label="Выбрать — Кесадилья «Четыре сыра»">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Закуски" data-price="220" data-code="2957e3" data-available="1">
+                <img src="shop/images/menu/2957e3.webp" loading="lazy" alt="Начос с гуакамоле" width="620" height="930">
+                <h3>Начос с гуакамоле</h3>
+                <p data-full="Хрустящие пшеничные чипсы собственного приготовления с традиционным соусом «Гуакамоле» из спелых авокадо. /130u">Хрустящие пшеничные чипсы с гуакамоле</p><template><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="130" data-name="Гуакамоле · 40 г">Гуакамоле · 40 г<span>+130 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус айоли · 40 г">Соус айоли · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус чипотле · 40 г">Соус чипотле · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус 1000 островов · 40 г">Соус 1000 островов · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Сырный соус · 40 г">Сырный соус · 40 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Соус сладкий чили · 40 г">Соус сладкий чили · 40 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>220 ₽</b><button aria-label="Выбрать — Начос с гуакамоле">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Тако" data-price="430" data-code="29579c" data-available="1">
+                <img src="shop/images/menu/29579c.webp" loading="lazy" alt="Тако с говядиной" width="620" height="1111">
+                <h3>Тако с говядиной</h3>
+                <small>140 г</small><p data-full='Пряная говядина, соус “Чипотле”, сальса "Пико-де-гайо", адыгейский сыр, маринованный в гибискусе лук, кинза'>Пряная говядина, чипотле, свежая сальса и адыгейский сыр</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без лука">Без лука<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>430 ₽</b><button aria-label="Выбрать — Тако с говядиной">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Буррито" data-price="520" data-code="2957c4" data-available="1">
+                <img src="shop/images/menu/2957c4.webp" loading="lazy" alt="Буррито с говядиной" width="620" height="930">
+                <h3>Буррито с говядиной</h3>
+                <small>320 г</small><p data-full='Пряная говядина, кукуруза, фасоль, сладкий перец, маринованные огурцы, салат "Коул слоу", соус "Чипотле"'>Говядина с фасолью, кукурузой и салатом коул-слоу</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без сладкого перца">Без сладкого перца<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без фасоли">Без фасоли<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без маринованных огурцов">Без маринованных огурцов<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кукурузы">Без кукурузы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="70" data-name="Бекон · 20 г">Бекон · 20 г<span>+70 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Сыр полумягкий · 20 г">Сыр полумягкий · 20 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>520 ₽</b><button aria-label="Выбрать — Буррито с говядиной">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Десерты" data-price="320" data-code="29581b" data-available="1">
+                <img src="shop/images/menu/29581b.webp" loading="lazy" alt="Чуррос с английским кремом" width="620" height="930">
+                <h3>Чуррос с английским кремом</h3>
+                <small>240 г</small><p data-full="Традиционная испанская сладкая выпечка из заварного теста с сахаром и английским кремом">Заварное тесто, сахар и английский крем</p><template><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="100" data-name="Доп. английский крем">Доп. английский крем<span>+100 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>320 ₽</b><button aria-label="Выбрать — Чуррос с английским кремом">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Тако" data-price="330" data-code="2957a7" data-available="1">
+                <img src="shop/images/menu/2957a7.webp" loading="lazy" alt="Тако с бататом" width="620" height="1111">
+                <h3>Тако с бататом</h3>
+                <small>150 г</small><p data-full="Жареный батат, адыгейский сыр, соус «Айоли», редис, кинза">Жареный батат, адыгейский сыр, соус «Айоли», редис, кинза</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="15" data-name="Лайм (1/8)">Лайм (1/8)<span>+15 ₽</span></label>
+<label><input type="checkbox" value="10" data-name="Лепёшки (2 шт)">Лепёшки (2 шт)<span>+10 ₽</span></label>
+<label><input type="checkbox" value="20" data-name="Халапеньо (20 г)">Халапеньо (20 г)<span>+20 ₽</span></label>
+<label><input type="checkbox" value="65" data-name="Авокадо (30 гр.)">Авокадо (30 гр.)<span>+65 ₽</span></label>
+<label><input type="checkbox" value="70" data-name='Сыр «Дор блю» (20 г)'>Сыр «Дор блю» (20 г)<span>+70 ₽</span></label>
+<label><input type="checkbox" value="30" data-name="Сыр полумягкий (20 г)">Сыр полумягкий (20 г)<span>+30 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Бекон (20 г)">Бекон (20 г)<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>330 ₽</b><button aria-label="Выбрать — Тако с бататом">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Десерты|Новинки меню" data-price="300" data-code="c9351c" data-available="1">
+                <img src="shop/images/menu/c9351c.webp" loading="lazy" alt="Бала Баяна" width="620" height="1111">
+                <span class="tag">Новинка</span><h3>Бала Баяна</h3>
+                <p data-full="Бразильский десерт, состоящий из сочных кокосовых шариков со сгущённым молоком, соленой карамелью и орехами кешью">Бразильские кокосовые шарики со сгущённым молоком</p><template></template>
+                <div class="buy"><b>300 ₽</b><button aria-label="Выбрать — Бала Баяна">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Новинки меню|Салаты" data-price="490" data-code="c9351b" data-available="0">
+                <img src="shop/images/menu/c9351b.webp" loading="lazy" alt="Салат с тунцом, брокколи и соусом песто" width="620" height="770">
+                <span class="tag">Недоступно для заказа</span><h3>Салат с тунцом, брокколи и соусом песто</h3>
+                <p data-full="Тунец, томаты черри, брокколи, цветная капуста, шпинат, оливки, соус Песто, соевый соус, мята, кинза, семена тыквы">Тунец с брокколи, томатами черри, шпинатом и песто</p><template></template>
+                <div class="buy"><b>490 ₽</b><button aria-label="Подробнее — Салат с тунцом, брокколи и соусом песто">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Горячие блюда|Сезонное меню" data-price="450" data-code="c9351a" data-available="0">
+                <img src="shop/images/menu/c9351a.webp" loading="lazy" alt="Пастель де Чокло" width="620" height="770">
+                <span class="tag">Недоступно для заказа</span><h3>Пастель де Чокло</h3>
+                <p data-full="Пряный говяжий фарш, кукурузное пюре, маринованный в гибискусе лук, кинза">Пряный говяжий фарш, кукурузное пюре, маринованный в гибискусе лук, кинза</p><template></template>
+                <div class="buy"><b>450 ₽</b><button aria-label="Подробнее — Пастель де Чокло">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Сезонное меню|Супы" data-price="330" data-code="c93519" data-available="0">
+                <img src="shop/images/menu/c93519.webp" loading="lazy" alt="Суп де Калабаса" width="620" height="770">
+                <span class="tag">Недоступно для заказа</span><h3>Суп де Калабаса</h3>
+                <p data-full="Куриное филе, тыква, лук репчатый, фасоль, томаты, кинза">Куриное филе, тыква, лук репчатый, фасоль, томаты, кинза</p><template></template>
+                <div class="buy"><b>330 ₽</b><button aria-label="Подробнее — Суп де Калабаса">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Сезонное меню|Тако" data-price="420" data-code="c93514" data-available="0">
+                <img src="shop/images/menu/c93514.webp" loading="lazy" alt="Тако-бургер" width="620" height="770">
+                <span class="tag">Недоступно для заказа</span><h3>Тако-бургер</h3>
+                <p data-full="Пшеничная тортилья, говяжий фарш, айсберг, сыр хохланд, домашний луковый кетчуп, кинза">Говяжий фарш в тортилье с сыром, салатом и луковым кетчупом</p><template></template>
+                <div class="buy"><b>420 ₽</b><button aria-label="Подробнее — Тако-бургер">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Горячие блюда" data-price="470" data-code="c65f13" data-available="1">
+                <img src="shop/images/menu/c65f13.webp" loading="lazy" alt="Кубинский сэндвич со свининой" width="620" height="924">
+                <h3>Кубинский сэндвич со свининой</h3>
+                <p data-full="Чиабатта, томлёная свинина, маринованные огурцы, маринованный в гибискусе лук, горчица, соус барбекю, банановый кетчуп, картофель фри">Чиабатта с томлёной свининой, огурцами и горчицей</p><template></template>
+                <div class="buy"><b>470 ₽</b><button aria-label="Выбрать — Кубинский сэндвич со свининой">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Соусы" data-price="70" data-code="c5d208" data-available="1">
+                <div class="no-photo">Нет фото</div>
+                <span class="tag">Острое</span><h3>Соус «Смерть»</h3>
+                <small>10 г</small><p data-full='Суперострый соус на основе перца «Каролина Рипер»'>Суперострый соус на основе перца «Каролина Рипер»</p><template></template>
+                <div class="buy"><b>70 ₽</b><button aria-label="Выбрать — Соус «Смерть»">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Новинки меню|Тако" data-price="450" data-code="c280ac" data-available="1">
+                <img src="shop/images/menu/c280ac.webp" loading="lazy" alt="Тако биррия" width="620" height="770">
+                <span class="tag">Новинка</span><h3>Тако биррия</h3>
+                <p data-full="Томленая говядина, сыр, репчатый лук, кинза, соус хойсин. Подаётся с густым говяжьим бульоном">Томлёная говядина с сыром и кинзой, густой бульон</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без лука">Без лука<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Сыр полумягкий · 20 г">Сыр полумягкий · 20 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>450 ₽</b><button aria-label="Выбрать — Тако биррия">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Новинки меню|Тако" data-price="330" data-code="c28096" data-available="1">
+                <img src="shop/images/menu/c28096.webp" loading="lazy" alt="Тако с треской и соусом тартар" width="620" height="1111">
+                <span class="tag">Новинка</span><h3>Тако с треской и соусом тартар</h3>
+                <small>210 г</small><p data-full="Филе трески в хрустящей панировке, домашний соус тартар, зеленый горошек в кокосовом молоке, маринованный лук в гибискусе, кинза">Треска в панировке, соус тартар и зелёный горошек</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без лука">Без лука<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>330 ₽</b><button aria-label="Выбрать — Тако с треской и соусом тартар">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Супы" data-price="350" data-code="bff851" data-available="1">
+                <img src="shop/images/menu/bff851.webp" loading="lazy" alt="Суп чили" width="620" height="930">
+                <h3>Суп чили</h3>
+                <small>250 г</small><p data-full="Сладко-копченый говяжий бульон, остро-пряный «Чили кон карне», нарезанный соломкой начос, кинза, кукуруза фри">Копчёный говяжий бульон с чили кон карне и начос</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset></template>
+                <div class="buy"><b>350 ₽</b><button aria-label="Выбрать — Суп чили">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Супы" data-price="330" data-code="bff84f" data-available="1">
+                <img src="shop/images/menu/bff84f.webp" loading="lazy" alt="Сырный крем-суп" width="620" height="930">
+                <h3>Сырный крем-суп</h3>
+                <small>250 г</small><p data-full="Сливочный сыр, плавленный сыр, морковь, репчатый лук, картофель, молоко, зеленое масло, кукуруза фри">Сливочный суп с плавленым сыром и овощами</p><template></template>
+                <div class="buy"><b>330 ₽</b><button aria-label="Выбрать — Сырный крем-суп">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Новинки меню|Тако" data-price="350" data-code="bff803" data-available="0">
+                <img src="shop/images/menu/bff803.webp" loading="lazy" alt="Тостада с креветкой и абрикосом" width="620" height="1111">
+                <span class="tag">Недоступно для заказа</span><h3>Тостада с креветкой и абрикосом</h3>
+                <small>170 г</small><p data-full="Сырный салат, обжаренная креветка, абрикос, соус «Сладкий чили», нити чили, кинза">Креветка, абрикос, сырный салат и сладкий чили</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset></template>
+                <div class="buy"><b>350 ₽</b><button aria-label="Подробнее — Тостада с креветкой и абрикосом">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Буррито" data-price="400" data-code="be8bb4" data-available="1">
+                <img src="shop/images/menu/be8bb4.webp" loading="lazy" alt="Буррито с фалафелем" width="620" height="930">
+                <h3>Буррито с фалафелем</h3>
+                <small>320 г</small><p data-full="Фалафель, красная капуста, томаты, шпинат, фасоль, кукуруза, мусс из перца, майонез из цветной капусты, соус гуакамоле">Фалафель с капустой, шпинатом и муссом из перца</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без фасоли">Без фасоли<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без томатов">Без томатов<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кукурузы">Без кукурузы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="130" data-name="Гуакамоле · 40 г">Гуакамоле · 40 г<span>+130 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>400 ₽</b><button aria-label="Выбрать — Буррито с фалафелем">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Горячие блюда|Новинки меню" data-price="530" data-code="bff7ef" data-available="1">
+                <img src="shop/images/menu/bff7ef.webp" loading="lazy" alt="Сэндвич с курицей «Аль пастор»" width="620" height="930">
+                <span class="tag">Новинка</span><h3>Сэндвич с курицей «Аль пастор»</h3>
+                <small>390 г</small><p data-full="Хлеб зерновой, курица маринованная в цитрусах, обжаренный болгарский перец, маринованная капуста, маринованные огурцы, сыр полумягкий, соус «Чипотле». Подаётся с картофелем фри">Курица в цитрусовом маринаде на зерновом хлебе</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без перца">Без перца<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без маринованных огурцов">Без маринованных огурцов<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="130" data-name="Гуакамоле · 40 г">Гуакамоле · 40 г<span>+130 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус айоли · 40 г">Соус айоли · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус чипотле · 40 г">Соус чипотле · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус 1000 островов · 40 г">Соус 1000 островов · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Соус сырный · 40 г">Соус сырный · 40 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Соус сладкий чили · 40 г">Соус сладкий чили · 40 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="70" data-name="Доп. картофель фри · 70 г">Доп. картофель фри · 70 г<span>+70 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>530 ₽</b><button aria-label="Выбрать — Сэндвич с курицей «Аль пастор»">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Горячие блюда|Новинки меню" data-price="470" data-code="bff7f4" data-available="1">
+                <img src="shop/images/menu/bff7f4.webp" loading="lazy" alt="Энчилада" width="620" height="930">
+                <span class="tag">Новинка</span><h3>Энчилада</h3>
+                <small>370 г</small><p data-full="Курица, маринованная в цитрусах, лук, морковь, болгарский перец, сыр моцарелла, соус «Пиллати», кинза">Маринованная курица со сладким перцем и сыром</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>470 ₽</b><button aria-label="Выбрать — Энчилада">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Горячие блюда" data-price="590" data-code="5d5e62" data-available="0">
+                <img src="shop/images/menu/5d5e62.webp" loading="lazy" alt="Бургер с цыплёнком" width="620" height="930">
+                <span class="tag">Недоступно для заказа</span><h3>Бургер с цыплёнком</h3>
+                <small>400 г</small><p data-full='Булочка, нежнейшее филе курицы в хрустящем кляре, сыр "Чеддер", салат Айсберг, яблочная сальса, соус «1000 островов». Подаётся с салатом "Коул слоу" и картофелем фри'>Цыплёнок в кляре с чеддером и айсбергом</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без сыра">Без сыра<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="130" data-name="Гуакамоле · 40 г">Гуакамоле · 40 г<span>+130 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус айоли · 40 г">Соус айоли · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус чипотле · 40 г">Соус чипотле · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус 1000 островов · 40 г">Соус 1000 островов · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Соус сырный · 40 г">Соус сырный · 40 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Соус сладкий чили · 40 г">Соус сладкий чили · 40 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Доп. батат фри · 30 г">Доп. батат фри · 30 г<span>+50 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>590 ₽</b><button aria-label="Подробнее — Бургер с цыплёнком">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Горячие блюда" data-price="530" data-code="295813" data-available="1">
+                <img src="shop/images/menu/295813.webp" loading="lazy" alt="Фахитос с говядиной" width="620" height="930">
+                <h3>Фахитос с говядиной</h3>
+                <small>270 г</small><p data-full="Пряная говядина, красный лук, мексиканский рис, стручковая фасоль, сладкий перец, кукуруза, перец чили, пшеничная тортилья, кинза">Говядина с мексиканским рисом и стручковой фасолью</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без перца чили">Без перца чили<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без фасоли">Без фасоли<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>530 ₽</b><button aria-label="Выбрать — Фахитос с говядиной">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Горячие блюда" data-price="440" data-code="295815" data-available="1">
+                <img src="shop/images/menu/295815.webp" loading="lazy" alt="Фахитос с курицей" width="620" height="930">
+                <h3>Фахитос с курицей</h3>
+                <small>270 г</small><p data-full="Курица, приготовленная на открытом огне, красный лук, мексиканский рис, стручковая фасоль, сладкий перец, кукуруза, перец чили, пшеничная тортилья, кинза">Курица с гриля, мексиканский рис и стручковая фасоль</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без перца чили">Без перца чили<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без фасоли">Без фасоли<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>440 ₽</b><button aria-label="Выбрать — Фахитос с курицей">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Горячие блюда" data-price="470" data-code="7761c0" data-available="1">
+                <img src="shop/images/menu/7761c0.webp" loading="lazy" alt="Чимичанга" width="620" height="930">
+                <h3>Чимичанга</h3>
+                <small>320 г</small><p data-full='Курица, приготовленная на открытом огне, сыр Моцарелла, томаты, соус "Чипотле", сальса «Пико-де-гайо», соус глазурь'>Курица с гриля, моцарелла, томаты и чипотле</p><template><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>470 ₽</b><button aria-label="Выбрать — Чимичанга">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Закуски|Новинки меню" data-price="750" data-code="bff7d8" data-available="1">
+                <img src="shop/images/menu/bff7d8.webp" loading="lazy" alt="Пивная тарелка" width="620" height="930">
+                <span class="tag">Новинка</span><h3>Пивная тарелка</h3>
+                <small>450 г</small><p data-full="Начос, крылья в хрустящей панировке, батат фри, чесночные гренки с пармезаном, сырные шарики, соус «Сырный», соус «Трюфельный айоли», соус «Барбекю»">Крылья, начос, батат фри, гренки и сырные шарики</p><template><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="80" data-name="Начос · 60 г">Начос · 60 г<span>+80 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Батат фри · 30 г">Батат фри · 30 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="130" data-name="Гуакамоле · 40 г">Гуакамоле · 40 г<span>+130 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико де-Гайо" · 40 г'>Сальса "Пико де-Гайо" · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус айоли · 40 г">Соус айоли · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус чипотле · 40 г">Соус чипотле · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус 1000 островов · 40 г">Соус 1000 островов · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Сырный соус · 40 г">Сырный соус · 40 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Соус сладкий чили · 40 г">Соус сладкий чили · 40 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>750 ₽</b><button aria-label="Выбрать — Пивная тарелка">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Закуски" data-price="355" data-code="b88597" data-available="1">
+                <img src="shop/images/menu/b88597.webp" loading="lazy" alt="Тёплые начос с томлёной свининой" width="620" height="930">
+                <h3>Тёплые начос с томлёной свининой</h3>
+                <small>200 г</small><p data-full="Начос, гуакамоле, томлёная свинина, чипотле, томатная сальса, кинза">Начос со свининой, гуакамоле, чипотле и сальсой</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="45" data-name="Лайм 1/8">Лайм 1/8<span>+45 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Начос · 130 г">Начос · 130 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>355 ₽</b><button aria-label="Выбрать — Тёплые начос с томлёной свининой">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Закуски" data-price="300" data-code="acbe8a" data-available="1">
+                <img src="shop/images/menu/acbe8a.webp" loading="lazy" alt="Фалафель фри" width="620" height="930">
+                <h3>Фалафель фри</h3>
+                <small>200 г</small><p data-full="Хрустящие шарики из фалафеля, соус на основе базилика и сметаны">Хрустящие шарики из фалафеля, соус на основе базилика и сметаны</p><template><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="130" data-name="Гуакамоле · 40 г">Гуакамоле · 40 г<span>+130 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус Айоли · 40 г">Соус Айоли · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус Чипотле · 40 г">Соус Чипотле · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус 1000 островов · 40 г">Соус 1000 островов · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Сырный соус · 40 г">Сырный соус · 40 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Соус сладкий чили · 40 г">Соус сладкий чили · 40 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>300 ₽</b><button aria-label="Выбрать — Фалафель фри">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Закуски|Новинки меню" data-price="420" data-code="b8858d" data-available="1">
+                <img src="shop/images/menu/b8858d.webp" loading="lazy" alt="Батат фри с сыром пармезан и соусом айоли" width="620" height="930">
+                <span class="tag">Новинка</span><h3>Батат фри с сыром пармезан и соусом айоли</h3>
+                <small>190 г</small><p data-full='Батат, обжаренный во фритюре, трюфельное масло, сыр «Пармезан», соус «Айоли»'>Батат, обжаренный во фритюре, трюфельное масло, сыр «Пармезан», соус «Айоли»</p><template><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="130" data-name="Гуакамоле · 40 г">Гуакамоле · 40 г<span>+130 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус айоли · 40 г">Соус айоли · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус чипотле · 40 г">Соус чипотле · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус 1000 островов · 40 г">Соус 1000 островов · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Сырный соус · 40 г">Сырный соус · 40 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Соус сладкий чили · 40 г">Соус сладкий чили · 40 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>420 ₽</b><button aria-label="Выбрать — Батат фри с сыром пармезан и соусом айоли">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Закуски" data-price="345" data-code="5d5f28" data-available="1">
+                <img src="shop/images/menu/5d5f28.webp" loading="lazy" alt="Картофель фри с трюфельным соусом" width="620" height="930">
+                <h3>Картофель фри с трюфельным соусом</h3>
+                <small>190 г</small><p data-full="Подаётся с зелёным луком и беконом">Подаётся с зелёным луком и беконом</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без лука">Без лука<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без бекона">Без бекона<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="130" data-name="Гуакамоле · 40 г">Гуакамоле · 40 г<span>+130 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус Айоли · 40 г">Соус Айоли · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус Чипотле · 40 г">Соус Чипотле · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Соус 1000 островов · 40 г">Соус 1000 островов · 40 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Соус сырный · 40 г">Соус сырный · 40 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Соус сладкий чили · 40 г">Соус сладкий чили · 40 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="55" data-name="Соус трюфельный · 40 г">Соус трюфельный · 40 г<span>+55 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>345 ₽</b><button aria-label="Выбрать — Картофель фри с трюфельным соусом">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Кесадильи" data-price="440" data-code="2957b6" data-available="1">
+                <img src="shop/images/menu/2957b6.webp" loading="lazy" alt="Кесадилья с курицей и беконом" width="620" height="930">
+                <h3>Кесадилья с курицей и беконом</h3>
+                <p data-full="Приготовленная на открытом огне курица, карамелизированный бекон, томатная сальса, глазурь">Курица с гриля, бекон, томатная сальса и глазурь</p><template><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="110" data-name="Авокадо · 30 г">Авокадо · 30 г<span>+110 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Батат · 30 г">Батат · 30 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="70" data-name="Бекон · 20 г">Бекон · 20 г<span>+70 ₽</span></label>
+<label><input type="checkbox" value="70" data-name="Дорблю · 20 г">Дорблю · 20 г<span>+70 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>440 ₽</b><button aria-label="Выбрать — Кесадилья с курицей и беконом">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Кесадильи" data-price="440" data-code="b455de" data-available="1">
+                <img src="shop/images/menu/b455de.webp" loading="lazy" alt="Кесадилья «Аль Пастор»" width="620" height="930">
+                <h3>Кесадилья «Аль Пастор»</h3>
+                <small>270 г</small><p data-full="Сыры полумягких сортов, моцарелла, свинина, маринованная в цитрусах и обжаренная на открытом огне, соус пилатти, сальса пика-де-гайо, глазурь">Курица, свинина и полумягкие сыры</p><template><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="110" data-name="Авокадо · 30 г">Авокадо · 30 г<span>+110 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Батат · 30 г">Батат · 30 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="70" data-name="Бекон · 20 г">Бекон · 20 г<span>+70 ₽</span></label>
+<label><input type="checkbox" value="70" data-name="Дорблю · 20 г">Дорблю · 20 г<span>+70 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>440 ₽</b><button aria-label="Выбрать — Кесадилья «Аль Пастор»">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Кесадильи" data-price="420" data-code="2957ba" data-available="1">
+                <img src="shop/images/menu/2957ba.webp" loading="lazy" alt="Кесадилья с бататом и сыром «Дор блю»" width="620" height="930">
+                <h3>Кесадилья с бататом и сыром «Дор блю»</h3>
+                <small>240 г</small><p data-full="Батат, сыры полумягких сортов, голубой сыр «Дор блю», томатная сальса, глазурь">Батат, сыры полумягких сортов, голубой сыр «Дор блю», томатная сальса, глазурь</p><template><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="110" data-name="Авокадо · 30 г">Авокадо · 30 г<span>+110 ₽</span></label>
+<label><input type="checkbox" value="50" data-name="Батат · 30 г">Батат · 30 г<span>+50 ₽</span></label>
+<label><input type="checkbox" value="70" data-name="Бекон · 20 г">Бекон · 20 г<span>+70 ₽</span></label>
+<label><input type="checkbox" value="70" data-name="Дорблю · 20 г">Дорблю · 20 г<span>+70 ₽</span></label>
+<label><input type="checkbox" value="60" data-name="Халапеньо · 20 г">Халапеньо · 20 г<span>+60 ₽</span></label>
+<label><input type="checkbox" value="50" data-name='Сальса "Пико-де-Гайо" · 40 г'>Сальса "Пико-де-Гайо" · 40 г<span>+50 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>420 ₽</b><button aria-label="Выбрать — Кесадилья с бататом и сыром «Дор блю»">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Напитки" data-price="350" data-code="777e79" data-available="0">
+                <img src="shop/images/menu/777e79.webp" loading="lazy" alt="Молочный коктейль" width="620" height="930">
+                <span class="tag">Недоступно для заказа</span><h3>Молочный коктейль</h3>
+                <small>320 мл</small><p data-full="Мороженое, молоко, взбитые сливки · 320 мл">Мороженое, молоко, взбитые сливки</p><template></template>
+                <div class="buy"><b>350 ₽</b><button aria-label="Подробнее — Молочный коктейль">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Напитки" data-price="200" data-code="29584b" data-available="0">
+                <img src="shop/images/menu/29584b.webp" loading="lazy" alt="Кола в банке" width="620" height="930">
+                <span class="tag">Недоступно для заказа</span><h3>Кола в банке</h3>
+                <p data-full=""></p><template></template>
+                <div class="buy"><b>200 ₽</b><button aria-label="Подробнее — Кола в банке">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Напитки" data-price="200" data-code="295838" data-available="1">
+                <img src="shop/images/menu/295838.webp" loading="lazy" alt="Безалкогольная «Палома»" width="620" height="930">
+                <h3>Безалкогольная «Палома»</h3>
+                <p data-full="Грейпфрут, красный апельсин, гибискус">Грейпфрут, красный апельсин, гибискус</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без льда">Без льда<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="260" data-name="1л.">1л.<span>+260 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>200 ₽</b><button aria-label="Выбрать — Безалкогольная «Палома»">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Напитки" data-price="200" data-code="295842" data-available="1">
+                <img src="shop/images/menu/295842.webp" loading="lazy" alt="Безалкогольная пина колада" width="620" height="1102">
+                <h3>Безалкогольная пина колада</h3>
+                <p data-full="Кокос, ананасовый сок, содовая">Кокос, ананасовый сок, содовая</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без льда">Без льда<span></span></label>
+</fieldset></template>
+                <div class="buy"><b>200 ₽</b><button aria-label="Выбрать — Безалкогольная пина колада">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Напитки" data-price="120" data-code="3b6054" data-available="0">
+                <img src="shop/images/menu/3b6054.webp" loading="lazy" alt="Пунш" width="620" height="930">
+                <span class="tag">Недоступно для заказа</span><h3>Пунш</h3>
+                <p data-full="Готовим на основе кордиалов, которые варим сами">Готовим на основе кордиалов, которые варим сами</p><template><p>В Ассортименте — Малина, Мята, Гибискус, Кокос, Хризантема, Манго-Маракуйя, Облепиха, Лайм, Вишня, Имбирь, Клюква-Ваниль</p></template>
+                <div class="buy"><b>120 ₽</b><button aria-label="Подробнее — Пунш">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Напитки" data-price="220" data-code="3e9ff9" data-available="0">
+                <img src="shop/images/menu/3e9ff9.webp" loading="lazy" alt="Какао" width="620" height="930">
+                <span class="tag">Недоступно для заказа</span><h3>Какао</h3>
+                <small>200 мл</small><p data-full="Какао, молоко, сливки, маршмеллоу · 200 мл">Какао, молоко, сливки, маршмеллоу</p><template></template>
+                <div class="buy"><b>220 ₽</b><button aria-label="Подробнее — Какао">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Напитки" data-price="130" data-code="3b6030" data-available="0">
+                <img src="shop/images/menu/3b6030.webp" loading="lazy" alt="Фильтр-кофе" width="620" height="929">
+                <span class="tag">Недоступно для заказа</span><h3>Фильтр-кофе</h3>
+                <p data-full="Кофе, приготовленный методом однократного пролива горячей воды через слой молотого кофе · 200 мл">Фильтр-кофе</p><template></template>
+                <div class="buy"><b>130 ₽</b><button aria-label="Подробнее — Фильтр-кофе">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Напитки" data-price="200" data-code="3b644d" data-available="0">
+                <img src="shop/images/menu/3b644d.webp" loading="lazy" alt="Чай" width="620" height="930">
+                <span class="tag">Недоступно для заказа</span><h3>Чай</h3>
+                <small>600 мл</small><p data-full=""></p><template><p>В Ассортименте — Черный, Зеленый</p></template>
+                <div class="buy"><b>200 ₽</b><button aria-label="Подробнее — Чай">Подробнее</button></div>
+            </article>
+            <article class="dish" data-group="Новинки меню|Тако" data-price="350" data-code="48fa85" data-available="1">
+                <img src="shop/images/menu/48fa85.webp" loading="lazy" alt="Тако с цыплёнком" width="620" height="924">
+                <span class="tag">Новинка</span><h3>Тако с цыплёнком</h3>
+                <small>210 г</small><p data-full="Нежное куриное филе в хрустящей панировке, соус «Айоли», сальса из манго и банана, маринованный лук в гибискусе, кукуруза фри,">Цыплёнок в панировке с айоли и фруктовой сальсой</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без лука">Без лука<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset><fieldset><legend>Добавить к блюду</legend><label><input type="checkbox" value="60" data-name='Очень острый соус «Смерть» домашний · 10 г'>Очень острый соус «Смерть» домашний · 10 г<span>+60 ₽</span></label>
+</fieldset></template>
+                <div class="buy"><b>350 ₽</b><button aria-label="Выбрать — Тако с цыплёнком">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Салаты" data-price="460" data-code="295891" data-available="1">
+                <img src="shop/images/menu/295891.webp" loading="lazy" alt="Боул с курицей" width="620" height="930">
+                <h3>Боул с курицей</h3>
+                <small>330 г</small><p data-full='Цыпленок в хрустящей панировке, фасоль, кукуруза, красная капуста, рис, начос, арахис, кинза, заправка, соус "BBQ"'>Цыплёнок с рисом, фасолью, капустой и начос</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без фасоли">Без фасоли<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без арахиса">Без арахиса<span></span></label>
+<label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset></template>
+                <div class="buy"><b>460 ₽</b><button aria-label="Выбрать — Боул с курицей">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Салаты" data-price="430" data-code="b455d9" data-available="1">
+                <img src="shop/images/menu/b455d9.webp" loading="lazy" alt="Цезарь с курицей" width="620" height="930">
+                <h3>Цезарь с курицей</h3>
+                <small>190 г</small><p data-full='Цыпленок в хрустящей панировке, домашний соус "Цезарь", салат Айсберг, яйцо, томаты, сыр «Пармезан», начос, нарезанные соломкой, кинза'>Цыплёнок в панировке, айсберг, черри и соус «Цезарь»</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset></template>
+                <div class="buy"><b>430 ₽</b><button aria-label="Выбрать — Цезарь с курицей">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Салаты" data-price="550" data-code="b455db" data-available="1">
+                <img src="shop/images/menu/b455db.webp" loading="lazy" alt="Цезарь с креветками" width="620" height="930">
+                <h3>Цезарь с креветками</h3>
+                <small>230 г</small><p data-full='Королевские креветки в хрустящей панировке, домашний соус "Цезарь", салат Айсберг, яйцо, томаты, сыр «Пармезан», начос, нарезанные соломкой, кинза'>Хрустящие креветки, айсберг, черри и соус «Цезарь»</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset></template>
+                <div class="buy"><b>550 ₽</b><button aria-label="Выбрать — Цезарь с креветками">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Соусы" data-price="130" data-code="29581d" data-available="1">
+                <img src="shop/images/menu/29581d.webp" loading="lazy" alt="Гуакамоле" width="620" height="930">
+                <h3>Гуакамоле</h3>
+                <p data-full="Густой соус из авокадо с перцем чили и лимонным соком">Густой соус из авокадо с перцем чили и лимонным соком</p><template></template>
+                <div class="buy"><b>130 ₽</b><button aria-label="Выбрать — Гуакамоле">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Соусы" data-price="50" data-code="29581e" data-available="1">
+                <img src="shop/images/menu/29581e.webp" loading="lazy" alt="Сальса «пико-де-гайо»" width="620" height="930">
+                <h3>Сальса «пико-де-гайо»</h3>
+                <p data-full="Мексиканский соус из свежих мелко нарезанных томатов">Мексиканский соус из свежих мелко нарезанных томатов</p><template></template>
+                <div class="buy"><b>50 ₽</b><button aria-label="Выбрать — Сальса «пико-де-гайо»">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Соусы" data-price="50" data-code="a44195" data-available="1">
+                <img src="shop/images/menu/a44195.webp" loading="lazy" alt="Глазурь" width="620" height="930">
+                <h3>Глазурь</h3>
+                <p data-full="Соевый соус, имбирь, чеснок, зира, кориандр, паприка, сахар, соль, корица">Соевый соус с имбирём, чесноком и пряностями</p><template></template>
+                <div class="buy"><b>50 ₽</b><button aria-label="Выбрать — Глазурь">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Соусы" data-price="50" data-code="29581f" data-available="1">
+                <img src="shop/images/menu/29581f.webp" loading="lazy" alt="Соус «Айоли»" width="620" height="930">
+                <h3>Айоли</h3>
+                <p data-full="«Домашний майонез» на основе яичных желтков, горчицы и чеснока">«Домашний майонез» на основе яичных желтков, горчицы и чеснока</p><template></template>
+                <div class="buy"><b>50 ₽</b><button aria-label="Выбрать — Айоли">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Соусы" data-price="50" data-code="295824" data-available="1">
+                <img src="shop/images/menu/295824.webp" loading="lazy" alt="Чипотле" width="620" height="930">
+                <h3>Чипотле</h3>
+                <p data-full="Соус на основе айоли с копчёным красным перцем и чили">Соус на основе айоли с копчёным красным перцем и чили</p><template></template>
+                <div class="buy"><b>50 ₽</b><button aria-label="Выбрать — Чипотле">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Соусы" data-price="55" data-code="776dcc" data-available="1">
+                <img src="shop/images/menu/776dcc.webp" loading="lazy" alt="Соус «Тысяча островов»" width="620" height="930">
+                <h3>Соус «Тысяча островов»</h3>
+                <small>40 г</small><p data-full=""></p><template></template>
+                <div class="buy"><b>55 ₽</b><button aria-label="Выбрать — Соус «Тысяча островов»">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Соусы" data-price="65" data-code="9364b2" data-available="1">
+                <img src="shop/images/menu/9364b2.webp" loading="lazy" alt="Сырный соус" width="620" height="930">
+                <h3>Сырный соус</h3>
+                <p data-full="Сыр, сливки, сладкий чили">Сыр, сливки, сладкий чили</p><template></template>
+                <div class="buy"><b>65 ₽</b><button aria-label="Выбрать — Сырный соус">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Соусы" data-price="50" data-code="a44120" data-available="1">
+                <img src="shop/images/menu/a44120.webp" loading="lazy" alt="Сладкий чили" width="620" height="930">
+                <h3>Сладкий чили</h3>
+                <p data-full="Красный перец чили, паприка, чеснок, соль">Красный перец чили, паприка, чеснок, соль</p><template></template>
+                <div class="buy"><b>50 ₽</b><button aria-label="Выбрать — Сладкий чили">Выбрать</button></div>
+            </article>
+            <article class="dish" data-group="Супы" data-price="320" data-code="2957d9" data-available="1">
+                <img src="shop/images/menu/2957d9.webp" loading="lazy" alt="Позоле" width="620" height="930">
+                <h3>Позоле</h3>
+                <small>250 г</small><p data-full='Традиционный мексиканский суп с томатами, томлёной свининой, пастой "Чипотле", кукурузой, красным луком, фасолью, сладким перцем и кинзой'>Мексиканский суп с томлёной свининой и кукурузой</p><template><fieldset><legend>Изменить состав</legend><label><input type="checkbox" value="0" data-name="Без кинзы">Без кинзы<span></span></label>
+</fieldset></template>
+                <div class="buy"><b>320 ₽</b><button aria-label="Выбрать — Позоле">Выбрать</button></div>
+            </article>
+        </div>
+        <p id="count" aria-live="polite"></p>
+        <button id="more" class="button button-dark" aria-controls="dishes">Показать ещё</button>
+    </section>
+
+    <section id="offers" class="offers section" aria-labelledby="offers-title">
+      <div class="wrap">
+        <h2 id="offers-title" data-reveal>Акции</h2>
+        <div class="offers-grid">
+          <article class="offer"><img class="offer-art" src="images/promo-taco.png" alt="Тако по вторникам" width="1080" height="608" loading="lazy"><div class="offer-copy"><h3>Тако-вторник</h3><strong>160 ₽</strong><p>Подробности у барменов.</p></div></article>
+          <article class="offer"><img class="offer-art" src="images/promo-combo.png" alt="Варианты комбо-обедов" width="1080" height="608" loading="lazy"><div class="offer-copy"><h3>Комбо-обеды</h3><strong>12:00–17:00</strong><p>Салат, суп и напиток за 320 ₽. Салат или суп, горячее и напиток за 420 ₽. Полный обед за 520 ₽.</p></div></article>
+          <article class="offer"><img class="offer-art" src="images/promo-monday.png" alt="Коктейли по понедельникам" width="1080" height="608" loading="lazy"><div class="offer-copy"><h3>Весёлый понедельник</h3><p>Коктейли из специального меню. До 18:00 — 1 = 3, после 18:00 — 1 = 2.</p></div></article>
+          <article class="offer"><img class="offer-art" src="images/promo-saturday.png" alt="Субботнее предложение на текилу" width="1080" height="608" loading="lazy"><div class="offer-copy"><h3>Текила-суббота</h3><p>Текила по сниженной цене.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="delivery" class="section delivery" aria-labelledby="delivery-title">
+      <div class="wrap delivery-grid">
+      <div data-reveal><h2 id="delivery-title">Доставка</h2><p>Ежедневно с 12:00 до 23:00.<br>Ориентировочное время — 60–90 минут.</p><a class="button button-dark" href="tel:+79677584316">Позвонить для заказа</a><form id="calculator"><h3>Рассчитать доставку</h3><label for="town">Куда доставить?</label>
+            <select id="town">
+                <option value="250">Йошкар-Ола</option>
+                <option value="270">Медведево</option>
+                <option value="0">Самовывоз</option><option value="other">Другие районы</option>
+            </select>
+            <label for="amount">Сумма заказа, ₽</label>
+            <input id="amount" type="text" inputmode="numeric" maxlength="18" aria-describedby="result" required placeholder="Например, 1 500 ₽">
+            
+            <p id="result" role="status" aria-live="polite"><span class="cost-row"><span>Доставка</span><b>—</b></span><span class="cost-row"><span>Итого</span><b>—</b></span></p>
+            </form></div>
+      <div class="delivery-details">
+        <div><strong>Бесплатно от 1 500 ₽</strong><span>В Йошкар-Оле и Медведеве</span></div>
+        <div><strong>До 1 500 ₽</strong><span>Йошкар-Ола — 250 ₽ · Медведево — 270 ₽</span></div>
+        <div class="delivery-disclosure"><strong class="districts">Доставка в другие районы</strong><div id="delivery-areas" class="delivery-areas"><div><p>Знаменский, Семёновка, Нолька, Данилово, Новотроицк, Сидорово, Новый, Савино, Руэм и Дорожный — по тарифам Яндекс Доставки за счёт покупателя.</p></div></div></div>
+      </div>
+      </div>
+    </section>
+
+  <section id="visit" class="visit section" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <h2 id="visit-title" data-reveal>Как нас найти</h2>
+        <div id="gis" class="visit-map">
+<div id="scheme" hidden><svg preserveAspectRatio="xMidYMid slice" viewBox="4 70 410 285" role="img" aria-label="Кафе на бульваре Чавайна у Советской улицы">
+                            <rect width="512" height="512" fill="#f4efe4"/>
+                            <g transform="rotate(20 209 222)">
+                                <path d="M-100 260H700" stroke="#fff" stroke-width="60"/>
+                                <path d="M-100 260H700" stroke="#badc9c" stroke-width="30"/>
+                                <path d="M-100 82H700M-100 412H700M263 -100V700M18 -100V700" stroke="white" stroke-width="24"/>
+                                <path d="M-100 82H700M-100 412H700M263 -100V700" stroke="#e7d3af" stroke-width="2"/>
+                                <g fill="#ded6c6" stroke="#d0c6b4">
+                                    <path d="M35 185h99v36H35zM147 177h39v16h54v28h-93zM290 185h94v36h-94zM399 186h75v35h-75zM43 305h137v30H43zM197 303h42v72h-42zM295 298h113v33H295zM53 112h96v41H53zM305 105h38v66h-38z"/>
+                                </g>
+                                <g fill="#233e49" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="bold">
+                                    <text x="124" y="266">бульвар Чавайна</text>
+                                    <text x="100" y="88">ул. Горького</text>
+                                    <text transform="translate(269 166) rotate(-90)">Советская ул.</text>
+                                    <text x="86" y="209">40</text><text x="330" y="208">34</text>
+                                </g>
+                            </g>
+                        </svg><strong>Сангрита</strong></div>
+<iframe title="Сангрита, бульвар Чавайна, 36 — Яндекс Карты" src="https://yandex.ru/map-widget/v1/?ll=47.89713871%2C56.63528855&amp;z=17&amp;pt=47.89713871%2C56.63528855%2Cpm2rdm" allowfullscreen></iframe>
+</div>
+                
+        <div class="visit-copy" data-reveal>
+          <address class="address-moment">Бульвар Чавайна, 36</address>
+          <dl class="hours"><div><dt>Вс–чт</dt><dd>12:00–00:00</dd></div><div><dt>Пт–сб</dt><dd>12:00–02:00</dd></div></dl>
+          <div class="actions"><a class="button button-dark" href="https://yandex.ru/maps/-/CCQt7VVNcB" target="_blank" rel="noopener">Яндекс Карты</a><a class="map-link" href="https://maps.google.com/?q=56.63528855,47.89713871" target="_blank" rel="noopener">Google Карты</a><a href="https://2gis.ru/yoshkarola/search/Сангрита/center/47.897139%2C56.635289/zoom/17" target="_blank" rel="noopener">2ГИС</a>
+                 
+                 <a href="https://taxi.yandex.ru/route?end-lat=56.635323&amp;end-lon=47.897003" target="_blank" rel="noopener">Вызвать такси</a>
+<button type="button" id="switchMap" aria-controls="gis">Показать схему проезда</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-content">
+      <div><a class="wordmark" href="#main" aria-label="Сангрита, главная"><img src="images/logo.png" width="125" height="125" alt="Сангрита" loading="lazy"></a><p><a href="tel:+79677584316">+7 (967) 758-43-16</a></p><p>ООО «Современные пищевые технологии»</p></div>
+      <nav aria-label="Информация о заведении"><button class="legal">Реквизиты кафе</button><template><div class="doc"><a target="_blank" rel="noopener" href="https://sangrita12.ru/p/3c4a66/">Оригинал на сайте кафе ↗</a><p>ООО  &quot;Современные пищевые технологии&quot;<br>ИНН: 1215217421<br>ОГРН: 1171215002716<br>Банк ПАО «Сбербанк России»<br>БИК 048860630<br>К/с 30101810300000000630<br>Р/с 40702810037000002773<br>Фактический адрес:424004, Республика Марий Эл, г. Йошкар-Ола, бул.Чавайна, д. 36<br>Юридический адрес: 424004, Республика Марий Эл, г. Йошкар-Ола, бул.Чавайна, д. 36<br>Телефон: 8 (967) 758-43-16.</p><img class="payments" src="shop/images/payments.png" alt="МИР, Mastercard, JCB, Visa" loading="lazy" width="1080" height="540"></div></template>
+<button class="legal">Договор-оферта</button><template><div class="doc"><a target="_blank" rel="noopener" href="https://sangrita12.ru/p/3c4b23/">Оригинал на сайте кафе ↗</a><p>Публичная оферта о продаже товаров дистанционным способом (действует c 22 мая 2020 года)<br>1. Термины и определения<br>1.1. В настоящей оферте, если из контекста не следует иное, нижеприведенные термины с заглавной буквы имеют следующие значения.<br>1.1.1. «Курьерская служба» – лица, оказывающие услуги по доставке Товаров от имени Продавца, или сотрудники Продавца.<br>1.1.2. «Кафе» - место изготовления Товаров.<br>1.1.3. «Продавец» – Общество с ограниченной ответственностью &quot;Современные пищевые технологии&quot; (ИНН 1215217421, ОГРН 1171215002716), местонахождение по адресу: 424004, Республика Марий Эл, г. Йошкар-Ола, бул.Чавайна, д. 36, <br>1.1.4. «Покупатель» – любое дееспособное лицо, намеренное заказать или приобрести, либо заказывающий, приобретающий или использующий Товары исключительно для личных, семейных, домашних или иных нужд, не связанных с осуществлением предпринимательской деятельности.<br>1.1.5. «Сайт» –   sangrita12.ru <br>1.1.6. «Телефон» – 8 (967) 758-43-16.<br>1.1.7. «Товары» - перечень продукции Продавца, представленный на Сайте, которые изготавливаются исключительно по заказу Покупателя. Товары могут отличаться от изображения на Сайте.<br>1.2. Для целей настоящей оферты термины и определения в единственном числе относятся также и к терминам и определениям во множественном числе.<br>1.3. Условия настоящей оферты действуют для Сайта, если иное прямо не предусмотрено настоящей офертой.<br>2. Общие положения<br>2.1. Продавец и Покупатель гарантируют, что обладают необходимой право- и дееспособностью, а также всеми правами, необходимыми для заключения и исполнения договора розничной купли-продажи дистанционным способом.<br>2.2. Покупатель обязуется ознакомиться с условиями настоящей оферты, с информацией, указанной на Сайте в отношении Товаров.<br>2.3. Продавец оставляет за собой право вносить изменения в настоящую оферту, в связи с чем Покупатель обязуется самостоятельно отслеживать наличие изменений в настоящей оферте.<br>2.4. При оформлении заказа Товаров Покупатель тем самым подтверждает, что он исполнил обязанности, предусмотренные пунктом 2.2. настоящей оферты.<br>2.5. Договор розничной купли-продажи дистанционным способом считается заключенным с момента получения Продавцом сообщения о намерении Покупателя приобрести Товары.<br>2.6. Срок, в течение которого действует предложение о заключении договора розничной купли-продажи дистанционным способом, является бессрочным.<br>3. Предмет Договора<br>3.1. Продавец продает Товары, указанные на Сайте, по ценам, представленным на Сайте, и/или Продавец продает Товары, представленные в Кафе, по ценам указанным в Кафе соответственно; доставляет Товар Курьерской службой, а Покупатель производит оплату и принимает Товары в соответствии с условиями настоящей оферты.<br>3.2. Право собственности и риск случайной гибели/повреждения Товаров переходит к Покупателю в момент приемки Товаров Покупателем.<br>4. Уведомления Покупателя<br>4.1. Продавец (или иное лицо по поручению Продавца) вправе отправлять сервисные сообщения (в том числе push-уведомления), а также совершать сервисные уведомления по телефону, информирующие Покупателя о совершенном им заказе, его составе, этапах его обработки и о готовности заказа. Такие сервисные сообщения и уведомления Покупателя по телефону направлены на контроль качества оказания услуг Покупателю и его информирование о надлежащем исполнении Продавцом своих обязательств по договору купли-продажи товаров дистанционным способом. Сервисные сообщения не могут быть отклонены Покупателем.<br>5. Оформление заказа Товаров<br>5.1. Заказ Покупателя может быть оформлен по Телефону и/или посредством заполнения электронной формы заказа на Сайте, в Кафе.<br>5.2. Покупатель обязуется предоставить достоверные данные, необходимые и достаточные для исполнения договора розничной купли-продажи Товаров дистанционным способом.<br>5.3. В случае возникновения у Покупателя дополнительных вопросов, касающихся Товаров, перед оформлением заказа, Покупатель должен обратиться к Продавцу по Телефону для получения необходимой информации, в соответствии с режимом работы, указанным на Сайте.<br>5.4. Покупатель может заказать только те Товары, которые есть в наличии у Продавца в момент оформления заказа Товаров у Продавца.<br>5.5. Покупатель имеет право удалить ингредиенты из состава Товара, при наличии технической возможности, при этом цена на Товар не меняется.<br>5.6. Покупатель не имеет право изменить состав заказа после его оформления на Сайте.<br>5.7. Если у Продавца отсутствует необходимое количество или ассортимент заказанных Покупателем Товаров, Продавец информирует об этом Покупателя по телефону в течение 60 минут или раньше этого времени после получения заказа Товаров от Покупателя. Покупатель вправе согласиться принять Товары в ином количестве или ассортименте, либо аннулировать свой заказ Товаров. В случае неполучения ответа Покупателя Продавец вправе аннулировать заказ Покупателя в полном объеме.<br>5.8. Продавец вправе временно приостановить прием заказов в случае технических неполадок или отсутствия ингредиентов, необходимых для изготовления Товаров или услуг общественного питания. <br>6. Доставка Товаров<br>6.1. Доставка Товаров осуществляется Курьерской службой по фактическому адресу, указанному Покупателем, при оформлении заказа или выборкой Товаров Покупателем (самовывозом).<br>6.2. Доставка Товаров в пределах зоны доставки осуществляется в соответствии с режимом работы Продавца, указанным на Сайте.<br>6.3. Доставка Товаров по адресам, не входящим в зону доставки, не осуществляется.<br>6.4. Срок доставки заказа: 60 — 90 минут с момента принятия заказа. В случае нарушения установленных сроков доставки Товаров, в силу обстоятельств непреодолимой силы («форс-мажор») в соответствии с Разделом 9 настоящей оферты Продавец не считается просрочившим доставку. В случае поступления большого количества заказов, а также сложной дорожной обстановки или плохих погодных условий время доставки может быть увеличено до 120 минут.<br>6.5. Доставка осуществляется при условии оплаты стоимости товаров или услуг общественного питания, в том числе и оплаты стоимости доставки Курьерской службой. Стоимость доставки Курьерской службой указана на сайте продавца.<br>6.6. Продавец вправе отказаться от исполнения договора розничной купли-продажи дистанционным способом в том случае, если Курьерская служба по прибытии к фактическому адресу доставки Покупателя, не может осуществить фактическую передачу доставленных Товаров по вине Покупателя (Покупатель в течение 10 минут не отвечает на телефонный вызов или не открывает дверь Курьерской службе).<br>7. Оплата Товаров<br>7.1. Цены на Товары определяются Продавцом в одностороннем порядке и указываются на Сайте.Цена на заказанный Покупателем Товар изменению не подлежит.<br>7.2. Оплата Товаров Покупателем производится в рублях Российской Федерации безналичными расчетами банковской картой на Сайте,Оплата происходит через ПАО СБЕРБАНК с использованием банковских карт следующих платёжных систем:<br>МИР ;<br>VISA International ;<br>Mastercard Worldwide ;<br>JCB .<br>Продавец оставляет за собой право изменить способ оплаты в случае наступления обстоятельств, указанных в разделе 9 настоящей Оферты.<br>7.3. Для оплаты Вы будете перенаправлены на платежный шлюз ПАО СБЕРБАНК. Соединение с платежным шлюзом и передача информации осуществляется в защищенном режиме с использованием протокола шифрования SSL. В случает если Ваш банк поддерживает технологию безопасного проведения интернет-платежей Verified By или Visa MasterCard SecureCode для проведения платежа также может потребоваться ввод специального пароля. Настоящий сайт поддерживает 256-битное шифрование. Конфиденциальность сообщаемой информации обеспечивается ПАО СБЕРБАНК. Введенная информация не будет предоставлена третьим лицам за исключением случаев, предусмотренных законодательством РФ. Проведение платежей по банковским картам осуществляется в строгом соответствии с требованиями платежных систем  МИР, Visa Int. MasterCard Europe Sprl.<br>7.4. Кассовый чек выдается на бумажном носителе;<br>7.5. Покупатель вправе в любое время обратиться к Продавцу с просьбой об отмене транзакции при оплате заказа путем безналичного расчета банковской картой. Решение о возврате денежных средств принимается Продавцом с учетом требований законодательства РФ и всех сложившихся обстоятельств. Возврат переведённых средств, производится на ваш банковский счёт в течение 5-30 рабочих дней (срок зависит от банка, который выдал вашу банковскую карту).<br>7.6. Действия Покупателя при возникновении проблем с оплатой<br>Оплата проходит в течение нескольких минут.<br>Оплата может не пройти, потому что:<br>Вы ввели неверные данные карты.<br>У карты закончился срок действия.<br>На карте недостаточно денег.<br>Нельзя подтвердить операцию по карте одноразовым паролем из СМС.<br>Банк установил запрет на оплату в интернете.</p><p>Если оплата не прошла:<br>Повторите попытку через 20 минут.<br>Обратитесь в банк, выпустивший карту.<br>Попробуйте оплатить другой картой.</p><p><br>8. Возврат и обмен Товаров<br>8.1. Возврат Товара надлежащего качества не допускается, поскольку Товар имеет индивидуально-определенные свойства, и может быть использован исключительно приобретающим его Покупателем.<br>8.2. Продавец обязан передать Покупателю Товары, которые полностью соответствуют его заказу, качество которых соответствует информации, представленной Покупателю при заключении договора розничной купли-продажи дистанционным способом, а также информации, доведенной до его сведения при передаче Товаров (на этикетке или вкладыше, прикрепленных к Товарам или их упаковке, либо другими способами, предусмотренными для отдельных видов Товаров).<br>8.3. При получении Товаров Покупатель проверяет соответствие полученных Товаров своему заказу, комплектность и отсутствие претензий к внешнему виду доставленных Товаров в течение 5 (Пяти) минут после получения Товаров.<br>8.4. В случае получения некачественных Товаров, либо несоответствия полученных Товаров заказанному (отсутствие заявленных ингредиентов в Товаре), Покупатель вправе потребовать замены таких Товаров Товарами надлежащего качества сразу в течение 5 (Пяти) минут после проверки соответствия полученного Товаров.<br>8.5. В случае невыполнения порядка предъявления претензии Покупателя по внешнему виду Товаров и их комплектности, предусмотренных пунктом 8.3, пунктом 8.4 настоящей оферты, претензии не принимаются.<br>9. Конфиденциальность и защита персональных данных<br>9.1. Продавец обрабатывает персональные данные согласно Федеральному закону №152-ФЗ «О персональных данных»<br>9.2. Продавец собирает следующие данные покупателя: номер телефона, адрес ( улица, номер дома, номер подъезда, номер квартиры)<br>9.3. Цели обработки персональных данных покупателя <br>Продавец собирает и обрабатывает персональную информацию Клиента в следующих целях:<br>  Формирование и расширение круга Клиентов .<br>  Организация рассылки информации о товарах и услугах, предоставляемых Компанией, посредством push-уведомлений и отправки писем на электронный адрес, в том числе в случае обращения Клиента в техническую поддержку.<br>  Проведение статистических и иных исследований на основе обезличенных данных.<br>9.4. Предоставляя персональную информацию при заполнении форм на сайте, Покупатель соглашается на ее обработку и использование.<br>9.5.Персональная информация Покупателя собирается, хранится, используется и передается в соответствии с Федеральным законом 27.07.2006 № 152-ФЗ «О персональных данных».<br>Информация о Покупателе не разглашается и не передается третьим лицам, кроме случаев, предусмотренных законодательством Российской Федерации.<br>10. Форс-мажор<br>10.1. Любая из Сторон освобождается от ответственности за полное или частичное неисполнение своих обязательств по настоящей оферте, если это неисполнение было вызвано обстоятельствами непреодолимой силы. Обстоятельства непреодолимой силы означают чрезвычайные события и обстоятельства, которые Стороны не могли ни предвидеть, ни предотвратить разумными средствами. Такие чрезвычайные события или обстоятельства включают в себя, в частности: забастовки, наводнения, пожары, землетрясения и иные стихийные бедствия, войны, военные действия и так далее.<br>11. Ответственность Сторон публичной оферты<br>11.1. Продавец не несет ответственности за ущерб, причиненный Покупателю вследствие ненадлежащего использования им Товаров, приобретённых у Продавца.<br>11.2. Продавец не отвечает за убытки Покупателя, возникшие в результате неправильного заполнения заказа, в том числе неправильного указания своих данных.<br>11.3. В случае злоупотребления Покупателем правами потребителя, включая, но не ограничиваясь, если Покупатель отказался от приемки и/или оплаты заказанного и доставленного Товара, Продавец вправе реализовать свое право на самозащиту, а именно: не принимать от него будущие заказы.<br>11.4. В случае одностороннего отказа Продавца от исполнения договора розничной купли-продажи дистанционным способом в соответствии с пунктом 6.6. настоящей публичной оферты, Продавец вправе вправе реализовать свое право на самозащиту, взыскать убытки с Покупателя. В случае, если Покупатель оплатил Товар до его доставки, оплаченная сумма не возвращается.</p></div></template>
+<button class="legal">Политика конфиденциальности</button><template><div class="doc"><a target="_blank" rel="noopener" href="https://sangrita12.ru/p/32bae6/">Оригинал на сайте кафе ↗</a><p>Политика в отношении обработки персональных данных<br>1. Общие положения<br>Настоящая политика обработки персональных данных составлена в соответствии с требованиями Федерального закона от 27.07.2006. №152-ФЗ «О персональных данных» и определяет порядок обработки персональных данных и меры по обеспечению безопасности персональных данных ООО «Современные пищевые технологии» (далее – Оператор).<br>1.1. Оператор ставит своей важнейшей целью и условием осуществления своей деятельности соблюдение прав и свобод человека и гражданина при обработке его персональных данных, в том числе защиты прав на неприкосновенность частной жизни, личную и семейную тайну.<br>1.2. Настоящая политика Оператора в отношении обработки персональных данных (далее – Политика) применяется ко всей информации, которую Оператор может получить о посетителях веб-сайта http://sangrita12.ru<br> <br>2. Основные понятия, используемые в Политике<br>2.1. Автоматизированная обработка персональных данных – обработка персональных данных с помощью средств вычислительной техники;<br>2.2. Блокирование персональных данных – временное прекращение обработки персональных данных (за исключением случаев, если обработка необходима для уточнения персональных данных);<br>2.3. Веб-сайт – совокупность графических и информационных материалов, а также программ для ЭВМ и баз данных, обеспечивающих их доступность в сети интернет по сетевому адресу http://sangrita12.ru;<br>2.4. Информационная система персональных данных — совокупность содержащихся в базах данных персональных данных, и обеспечивающих их обработку информационных технологий и технических средств;<br>2.5. Обезличивание персональных данных — действия, в результате которых невозможно определить без использования дополнительной информации принадлежность персональных данных конкретному Пользователю или иному субъекту персональных данных;<br>2.6. Обработка персональных данных – любое действие (операция) или совокупность действий (операций), совершаемых с использованием средств автоматизации или без использования таких средств с персональными данными, включая сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение персональных данных;<br>2.7. Оператор – государственный орган, муниципальный орган, юридическое или физическое лицо, самостоятельно или совместно с другими лицами организующие и (или) осуществляющие обработку персональных данных, а также определяющие цели обработки персональных данных, состав персональных данных, подлежащих обработке, действия (операции), совершаемые с персональными данными;<br>2.8. Персональные данные – любая информация, относящаяся прямо или косвенно к определенному или определяемому Пользователю веб-сайта http://sangrita12.ru;<br>2.9. Пользователь – любой посетитель веб-сайта http://sangrita12.ru;<br>2.10. Предоставление персональных данных – действия, направленные на раскрытие персональных данных определенному лицу или определенному кругу лиц;<br>2.11. Распространение персональных данных – любые действия, направленные на раскрытие персональных данных неопределенному кругу лиц (передача персональных данных) или на ознакомление с персональными данными неограниченного круга лиц, в том числе обнародование персональных данных в средствах массовой информации, размещение в информационно-телекоммуникационных сетях или предоставление доступа к персональным данным каким-либо иным способом;<br>2.12. Трансграничная передача персональных данных – передача персональных данных на территорию иностранного государства органу власти иностранного государства, иностранному физическому или иностранному юридическому лицу;<br>2.13. Уничтожение персональных данных – любые действия, в результате которых персональные данные уничтожаются безвозвратно с невозможностью дальнейшего восстановления содержания персональных данных в информационной системе персональных данных и (или) уничтожаются материальные носители персональных данных.<br> <br>3. Оператор может обрабатывать следующие персональные данные Пользователя<br>3.1. Фамилия, имя, отчество;<br>3.2. Номера телефонов;<br>3.3. Также на сайте происходит сбор и обработка обезличенных данных о посетителях (в т.ч. файлов «cookie») с помощью сервисов интернет-статистики (Яндекс Метрика и Гугл Аналитика и других).<br>3.4. Вышеперечисленные данные далее по тексту Политики объединены общим понятием Персональные данные.<br> <br>4. Цели обработки персональных данных<br>4.1. Цель обработки персональных данных Пользователя — предоставление доступа Пользователю к сервисам, информации и/или материалам, содержащимся на веб-сайте.<br>4.2. Также Оператор имеет право направлять Пользователю уведомления о новых продуктах и услугах, специальных предложениях и различных событиях. Пользователь всегда может отказаться от получения информационных сообщений, направив Оператору письмо на адрес электронной почты polina.ushakova97@mail.ru с пометкой «Отказ от уведомлений о новых продуктах и услугах и специальных предложениях».<br>4.3. Обезличенные данные Пользователей, собираемые с помощью сервисов интернет-статистики, служат для сбора информации о действиях Пользователей на сайте, улучшения качества сайта и его содержания.<br> <br>5. Правовые основания обработки персональных данных<br>5.1. Оператор обрабатывает персональные данные Пользователя только в случае их заполнения и/или отправки Пользователем самостоятельно через специальные формы, расположенные на сайте http://sangrita12.ru. Заполняя соответствующие формы и/или отправляя свои персональные данные Оператору, Пользователь выражает свое согласие с данной Политикой.<br>5.2. Оператор обрабатывает обезличенные данные о Пользователе в случае, если это разрешено в настройках браузера Пользователя (включено сохранение файлов «cookie» и использование технологии JavaScript).<br> <br>6. Порядок сбора, хранения, передачи и других видов обработки персональных данных<br>Безопасность персональных данных, которые обрабатываются Оператором, обеспечивается путем реализации правовых, организационных и технических мер, необходимых для выполнения в полном объеме требований действующего законодательства в области защиты персональных данных.<br>6.1. Оператор обеспечивает сохранность персональных данных и принимает все возможные меры, исключающие доступ к персональным данным неуполномоченных лиц.<br>6.2. Персональные данные Пользователя никогда, ни при каких условиях не будут переданы третьим лицам, за исключением случаев, связанных с исполнением действующего законодательства.<br>6.3. В случае выявления неточностей в персональных данных, Пользователь может актуализировать их самостоятельно, путем направления Оператору уведомление на адрес электронной почты Оператор аpolina.ushakova97@mail.ru с пометкой «Актуализация персональных данных».<br>6.4. Срок обработки персональных данных является неограниченным. Пользователь может в любой момент отозвать свое согласие на обработку персональных данных, направив Оператору уведомление посредством электронной почты на электронный адрес Оператора polina.ushakova97@mail.ru с пометкой «Отзыв согласия на обработку персональных данных».<br> <br>7. Трансграничная передача персональных данных<br>7.1. Оператор до начала осуществления трансграничной передачи персональных данных обязан убедиться в том, что иностранным государством, на территорию которого предполагается осуществлять передачу персональных данных, обеспечивается надежная защита прав субъектов персональных данных.<br>7.2. Трансграничная передача персональных данных на территории иностранных государств, не отвечающих вышеуказанным требованиям, может осуществляться только в случае наличия согласия в письменной форме субъекта персональных данных на трансграничную передачу его персональных данных и/или исполнения договора, стороной которого является субъект персональных данных.<br> <br>8. Заключительные положения<br>8.1. Пользователь может получить любые разъяснения по интересующим вопросам, касающимся обработки его персональных данных, обратившись к Оператору с помощью электронной почты polina.ushakova97@mail.ru.<br>8.2. В данном документе будут отражены любые изменения политики обработки персональных данных Оператором. Политика действует бессрочно до замены ее новой версией.<br>8.3. Актуальная версия Политики в свободном доступе расположена в сети Интернет по адресу http://sangrita12.ru.</p></div></template>
+    <button id="feedback">Электронная книга жалоб и предложений</button>
+</nav></div></footer>
+<a class="to-top" href="#top" aria-label="Наверх" title="Наверх"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l7-7 7 7M12 4v16"/></svg></a>
+<div id="toast" role="status"></div>
+<dialog id="popup" aria-labelledby="title">
+    <div class="dialogTop"><h2 id="title">Карточка блюда</h2><button id="close" aria-label="Закрыть">×</button></div>
+    <div id="inside"></div>
+</dialog>
 </body></html>
