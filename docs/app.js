@@ -9,6 +9,12 @@ function updateNavigation() {
 window.addEventListener('hashchange', updateNavigation);
 updateNavigation();
 
+// Пока страница в самом верху, стрелка не должна перекрывать приветствие.
+const toTop = document.querySelector('.to-top');
+function syncTopButton() { toTop.hidden = window.scrollY < 65; }
+window.addEventListener('scroll',syncTopButton,{passive:true});
+syncTopButton();
+
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const reveal = new IntersectionObserver((entries, observer) => {
     for (const entry of entries) {
@@ -518,7 +524,7 @@ function checkout() {
     method.name='payment';if(draft.payment)method.value=draft.payment;
     const note=add(order,'label','Комментарий (по желанию)','field');
     const comment=add(note,'textarea','');
-    comment.name='comment';comment.maxLength=400;comment.value=draft.comment||'';
+    comment.name='comment';comment.maxLength=400;comment.placeholder='До 400 символов';comment.value=draft.comment||'';
     order.oninput=order.onchange=()=>rememberOrder(order);
     const box=add(order,'div','','receipt');
     box.setAttribute('aria-live','polite');
@@ -537,18 +543,12 @@ function checkout() {
     back.onclick=showCart;
     order.onsubmit=e=>{
         e.preventDefault();
-        name.setCustomValidity(name.value.trim().length>=2?'':'Введи имя из двух или более символов.');
+        name.setCustomValidity((name.value.match(/\p{L}/gu)||[]).length>=2?'':'Введи имя, в котором есть хотя бы две буквы.');
         phone.setCustomValidity(/^(?:\+7|7|8)\d{10}$/.test(phone.value.replace(/[\s()-]/g,''))?'':'Введи номер из 11 цифр, начиная с +7 или 8.');
-        address.setCustomValidity(address.disabled || address.value.trim().length>=4?'':'Укажи улицу и дом.');
+        address.setCustomValidity(address.disabled || (address.value.trim().length>=4 && /\p{L}/u.test(address.value))?'':'Укажи улицу и дом.');
         if(!order.reportValidity())return;
         rememberOrder(order);
         showSummary();
-
-
-
-
-
-
 
     };
 }

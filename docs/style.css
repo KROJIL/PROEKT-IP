@@ -58,9 +58,9 @@ h2 { font-size: clamp(2.35rem, 5vw, 4.8rem); }
 .hero .button-dark, .visit .button-dark, .delivery .button-dark { background: #ffd65b; color: #251e2d; border-color: #ffd65b; }
 .hero .button-dark:hover, .visit .button-dark:hover, .delivery .button-dark:hover { background: #ffe596; border-color: #ffe596; }
 .hero a:focus-visible, .visit a:focus-visible, .delivery a:focus-visible { outline-color: #ffe37a; }
-[data-enter] .hero-copy { animation: hero-enter .4s ease-out both; }
+[data-enter] .hero-copy { animation: hero-enter .8s ease-out both; }
 @keyframes hero-enter { from { opacity: .65; translate: 0 8px; } }
-[data-reveal].revealed { animation: reveal-text .52s cubic-bezier(.22,.61,.36,1) both; }
+[data-reveal].revealed { animation: reveal-text .9s cubic-bezier(.22,.61,.36,1) both; }
 @keyframes reveal-text { from { opacity: .18; translate: 0 16px; } to { opacity: 1; translate: 0; } }
 .section { padding-block: clamp(36px, 4vw, 60px); scroll-margin-top: 12px; }
 .section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px 32px; margin-bottom: 24px; }
