@@ -1,6 +1,6 @@
 # Сангрита
 
-Учебный сайт-каталог такерии в Йошкар-Оле. [Открыть сайт](https://krojil.github.io/PROEKT-IP/) · [Исходный код](https://github.com/KROJIL/PROEKT-IP).
+Сайт-каталог такерии Сангрита. [Открыть сайт](https://krojil.github.io/PROEKT-IP/) · [Исходный код](https://github.com/KROJIL/PROEKT-IP).
 
 ## Локальный запуск
 
